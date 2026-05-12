@@ -1,0 +1,8 @@
+id: a4
+name: 1最新
+version: 1.0.0
+author: z
+icon: app.png
+desc: '1'
+files:
+  - 777.py
